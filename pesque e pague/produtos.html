@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lago Verde — Pacotes & Produtos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="produtos.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="nav-logo"><span>🎣</span> Lago Verde</a>
+    <ul class="nav-links">
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#especies">Espécies</a></li>
+      <li><a href="index.html#como-funciona">Como Funciona</a></li>
+      <li><a href="produtos.html" class="active">Produtos</a></li>
+      <li><a href="login.html" class="nav-btn">Reservar</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <p class="breadcrumb"><a href="index.html">Início</a> &rsaquo; Pacotes & Produtos</p>
+    <h1>Nossos Pacotes & Produtos</h1>
+    <p>Escolha o pacote ideal para sua visita ou alugue o equipamento que precisa. Temos opções para todos os perfis.</p>
+  </div>
+
+  <!-- BANNER PROMOÇÃO -->
+  <div class="destaque-banner">
+    <span>🎉</span>
+    <p>PROMOÇÃO DE MARÇO — 20% de desconto no Pacote Família nos fins de semana! Use o código: LAGOFAM</p>
+    <span>🎉</span>
+  </div>
+
+  <!-- FILTROS -->
+  <div class="filtros">
+    <button class="filtro-btn active">Todos</button>
+    <button class="filtro-btn">Pacotes de Entrada</button>
+    <button class="filtro-btn">Aluguel de Equipamentos</button>
+    <button class="filtro-btn">Tabela de Preços (kg)</button>
+    <button class="filtro-btn">Restaurante & Extras</button>
+  </div>
+
+  <!-- PACOTES DE ENTRADA -->
+  <section class="secao">
+    <div class="secao-header">
+      <div>
+        <p class="secao-tag">Ingresso & Acesso</p>
+        <h2 class="secao-titulo">Pacotes de Entrada</h2>
+      </div>
+      <a href="#" class="secao-ver-mais">Ver condições →</a>
+    </div>
+
+    <div class="pacotes-grid">
+      <!-- Pacote Básico -->
+      <div class="pacote-card">
+        <div class="pacote-visual verde">🎣</div>
+        <div class="pacote-body">
+          <h3 class="pacote-nome">Pacote Básico</h3>
+          <p class="pacote-desc">Ideal para quem quer testar e aproveitar o lago com custo acessível.</p>
+          <ul class="pacote-itens">
+            <li><span class="check">✓</span> Acesso ao lago (período de 4h)</li>
+            <li><span class="check">✓</span> 1 vara de pesca inclusa</li>
+            <li><span class="check">✓</span> Isca básica</li>
+            <li><span class="check">✓</span> Estacionamento gratuito</li>
+            <li><span class="x">✗</span> Uso de churrasqueira</li>
+            <li><span class="x">✗</span> Desconto no restaurante</li>
+          </ul>
+          <div class="pacote-preco-area">
+            <div class="pacote-preco">
+              <span class="preco-por">A partir de</span>
+              <span class="preco-valor">R$ 25</span>
+              <span class="preco-unidade">por pessoa</span>
+            </div>
+            <a href="login.html" class="btn-pacote">Escolher</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pacote Família (DESTAQUE) -->
+      <div class="pacote-card destaque">
+        <span class="badge-popular">⭐ Popular</span>
+        <div class="pacote-visual dourado">👨‍👩‍👧‍👦</div>
+        <div class="pacote-body">
+          <h3 class="pacote-nome">Pacote Família</h3>
+          <p class="pacote-desc">O favorito! Perfeito para um dia completo de lazer com toda a família.</p>
+          <ul class="pacote-itens">
+            <li><span class="check">✓</span> Acesso ao lago (dia inteiro)</li>
+            <li><span class="check">✓</span> 4 varas de pesca inclusas</li>
+            <li><span class="check">✓</span> Isca premium + extras</li>
+            <li><span class="check">✓</span> Uso de 1 quiosque com churrasqueira</li>
+            <li><span class="check">✓</span> 10% de desconto no restaurante</li>
+            <li><span class="check">✓</span> Estacionamento gratuito</li>
+          </ul>
+          <div class="pacote-preco-area">
+            <div class="pacote-preco">
+              <span class="preco-de">R$ 180</span>
+              <span class="preco-valor">R$ 140</span>
+              <span class="preco-unidade">para até 4 pessoas</span>
+            </div>
+            <a href="login.html" class="btn-pacote dourado-btn">Escolher</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pacote Premium -->
+      <div class="pacote-card">
+        <div class="pacote-visual azul">🏆</div>
+        <div class="pacote-body">
+          <h3 class="pacote-nome">Pacote Premium</h3>
+          <p class="pacote-desc">Para o pescador experiente que quer o máximo em estrutura e conforto.</p>
+          <ul class="pacote-itens">
+            <li><span class="check">✓</span> Acesso ao lago (dia inteiro)</li>
+            <li><span class="check">✓</span> Equipamento premium completo</li>
+            <li><span class="check">✓</span> Iscas variadas ilimitadas</li>
+            <li><span class="check">✓</span> Quiosque privativo reservado</li>
+            <li><span class="check">✓</span> 20% de desconto no restaurante</li>
+            <li><span class="check">✓</span> Guia de pesca incluso (2h)</li>
+          </ul>
+          <div class="pacote-preco-area">
+            <div class="pacote-preco">
+              <span class="preco-por">A partir de</span>
+              <span class="preco-valor">R$ 89</span>
+              <span class="preco-unidade">por pessoa</span>
+            </div>
+            <a href="login.html" class="btn-pacote">Escolher</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALUGUEL DE EQUIPAMENTOS -->
+  <section class="secao secao-alt">
+    <div class="secao-header">
+      <div>
+        <p class="secao-tag">Equipamentos</p>
+        <h2 class="secao-titulo">Aluguel de Equipamentos</h2>
+      </div>
+    </div>
+    <div class="produtos-grid">
+      <div class="produto-card">
+        <div class="produto-visual">🎣</div>
+        <div class="produto-info">
+          <div class="produto-nome">Vara Simples</div>
+          <div class="produto-desc">Vara de fibra, ideal para iniciantes. Linha e anzol inclusos.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 10</div>
+              <div class="produto-periodo">por dia</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🏹</div>
+        <div class="produto-info">
+          <div class="produto-nome">Vara Premium</div>
+          <div class="produto-desc">Vara de carbono profissional com molinete e linha resistente.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 25</div>
+              <div class="produto-periodo">por dia</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🪣</div>
+        <div class="produto-info">
+          <div class="produto-nome">Kit Iscas Básico</div>
+          <div class="produto-desc">Minhocas, milho e massa. Funciona para a maioria das espécies.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 8</div>
+              <div class="produto-periodo">por visita</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🦗</div>
+        <div class="produto-info">
+          <div class="produto-nome">Kit Iscas Premium</div>
+          <div class="produto-desc">Iscas artificiais + naturais. Variedade máxima para maximizar sua pesca.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 18</div>
+              <div class="produto-periodo">por visita</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🪑</div>
+        <div class="produto-info">
+          <div class="produto-nome">Cadeira de Pesca</div>
+          <div class="produto-desc">Cadeira dobrável confortável com apoio de braço e porta-copo.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 12</div>
+              <div class="produto-periodo">por dia</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🎒</div>
+        <div class="produto-info">
+          <div class="produto-nome">Kit Completo</div>
+          <div class="produto-desc">Vara premium + iscas premium + cadeira. O kit mais vendido!</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 45</div>
+              <div class="produto-periodo">por dia</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🧊</div>
+        <div class="produto-info">
+          <div class="produto-nome">Caixa de Isopor</div>
+          <div class="produto-desc">Para transportar seu pescado fresquinho para casa.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 6</div>
+              <div class="produto-periodo">por dia</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-visual">🎓</div>
+        <div class="produto-info">
+          <div class="produto-nome">Aula de Pesca</div>
+          <div class="produto-desc">2h com guia especializado. Perfeito para iniciantes e crianças.</div>
+          <div class="produto-footer">
+            <div>
+              <div class="produto-preco">R$ 35</div>
+              <div class="produto-periodo">por pessoa</div>
+            </div>
+            <button class="btn-add">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABELA DE PREÇOS POR KG -->
+  <section class="secao tabela-precos">
+    <div class="secao-header">
+      <div>
+        <p class="secao-tag">Preços do peixe</p>
+        <h2 class="secao-titulo">Tabela de Preços por Kg</h2>
+      </div>
+    </div>
+    <table class="tabela">
+      <thead>
+        <tr>
+          <th>Espécie</th>
+          <th>Peso médio</th>
+          <th>Preço por kg</th>
+          <th>Dificuldade</th>
+          <th>Disponibilidade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><div class="peixe-nome"><span class="peixe-emoji">🐟</span> Tilápia</div></td>
+          <td>0,5 – 2 kg</td>
+          <td><span class="preco-tabela">R$ 18</span></td>
+          <td>⭐ Fácil</td>
+          <td><span class="tag-disponivel">Disponível</span></td>
+        </tr>
+        <tr>
+          <td><div class="peixe-nome"><span class="peixe-emoji">🐠</span> Carpa</div></td>
+          <td>1 – 5 kg</td>
+          <td><span class="preco-tabela">R$ 22</span></td>
+          <td>⭐⭐⭐ Médio</td>
+          <td><span class="tag-disponivel">Disponível</span></td>
+        </tr>
+        <tr>
+          <td><div class="peixe-nome"><span class="peixe-emoji">🦈</span> Tucunaré</div></td>
+          <td>0,8 – 3 kg</td>
+          <td><span class="preco-tabela">R$ 28</span></td>
+          <td>⭐⭐⭐⭐ Difícil</td>
+          <td><span class="tag-disponivel">Disponível</span></td>
+        </tr>
+        <tr>
+          <td><div class="peixe-nome"><span class="peixe-emoji">🐡</span> Pintado</div></td>
+          <td>2 – 8 kg</td>
+          <td><span class="preco-tabela">R$ 35</span></td>
+          <td>⭐⭐⭐⭐ Difícil</td>
+          <td><span class="tag-limitado">Limitado</span></td>
+        </tr>
+        <tr>
+          <td><div class="peixe-nome"><span class="peixe-emoji">🐬</span> Pacu</div></td>
+          <td>1 – 4 kg</td>
+          <td><span class="preco-tabela">R$ 24</span></td>
+          <td>⭐⭐ Fácil/Médio</td>
+          <td><span class="tag-disponivel">Disponível</span></td>
+        </tr>
+        <tr>
+          <td><div class="peixe-nome"><span class="peixe-emoji">🐙</span> Bagre</div></td>
+          <td>0,3 – 1,5 kg</td>
+          <td><span class="preco-tabela">R$ 15</span></td>
+          <td>⭐ Fácil</td>
+          <td><span class="tag-disponivel">Disponível</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- INFORMAÇÕES PRÁTICAS -->
+  <div class="info-section">
+    <div>
+      <h2>Regras & Informações</h2>
+      <div class="info-item">
+        <h4>🎣 Regras de pesca</h4>
+        <p>Máximo de 2 varas por pescador. É proibido utilizar equipamentos elétricos ou redes. A devolução do peixe ao lago não é permitida após o manuseio.</p>
+      </div>
+      <div class="info-item">
+        <h4>⚖️ Como funciona o pagamento</h4>
+        <p>O peixe capturado é pesado na saída e cobrado pelo preço da tabela vigente. Aceito dinheiro, PIX, cartão de débito e crédito.</p>
+      </div>
+      <div class="info-item">
+        <h4>👶 Crianças</h4>
+        <p>Crianças até 6 anos não pagam entrada. De 7 a 12 anos, 50% de desconto no pacote básico. Menores de 18 anos devem estar acompanhados de responsável.</p>
+      </div>
+      <div class="info-item">
+        <h4>🐾 Animais</h4>
+        <p>Permitida a entrada de animais de estimação com coleira e guia. O tutor é responsável pelo comportamento do animal nas dependências.</p>
+      </div>
+    </div>
+    <div>
+      <h2>Horários de Funcionamento</h2>
+      <div class="horarios">
+        <div class="horario-item">
+          <div class="horario-dia">Segunda - Quinta</div>
+          <div class="horario-hora">07h – 17h</div>
+        </div>
+        <div class="horario-item">
+          <div class="horario-dia">Sexta-feira</div>
+          <div class="horario-hora">07h – 18h</div>
+        </div>
+        <div class="horario-item">
+          <div class="horario-dia">Sábado</div>
+          <div class="horario-hora">06h – 18h</div>
+        </div>
+        <div class="horario-item">
+          <div class="horario-dia">Domingo e Feriado</div>
+          <div class="horario-hora">06h – 17h</div>
+        </div>
+      </div>
+      <div class="info-item" style="margin-top: 32px;">
+        <h4>📍 Como chegar</h4>
+        <p>Rod. BR-060, Km 12, sentido Brasília. Procure a placa "Lago Verde" no lado direito da via. Amplo estacionamento gratuito.</p>
+      </div>
+      <div class="info-item">
+        <h4>📞 Reservas e dúvidas</h4>
+        <p>(62) 9 9999-0000 — WhatsApp disponível. Atendimento de segunda a sábado, das 8h às 18h.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA FINAL -->
+  <div class="cta-final">
+    <div>
+      <h2>Pronto para ir pescar?</h2>
+      <p>Reserve seu pacote online e garanta seu lugar no lago. Disponibilidade limitada nos fins de semana!</p>
+    </div>
+    <div class="cta-actions">
+      <a href="login.html" class="btn-primary">Reservar agora</a>
+      <a href="index.html" class="btn-outline">Voltar ao início</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" style="margin-bottom:12px;display:inline-flex;"><span>🎣</span> Lago Verde</a>
+      <p>O melhor pesque e pague da região. Natureza, diversão e muito peixe para toda família.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="index.html#sobre">Sobre Nós</a></li>
+        <li><a href="index.html#especies">Espécies</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="login.html">Minha Conta</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Serviços</h4>
+      <ul>
+        <li><a href="#">Aluguel de Equipamentos</a></li>
+        <li><a href="#">Restaurante</a></li>
+        <li><a href="#">Quiosques</a></li>
+        <li><a href="#">Eventos</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="#">📍 Rod. BR-060, Km 12</a></li>
+        <li><a href="#">📞 (62) 9 9999-0000</a></li>
+        <li><a href="#">✉️ contato@lagoverde.com</a></li>
+        <li><a href="#">🕐 Seg-Dom: 6h às 18h</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span>© 2025 Lago Verde Pesque e Pague. Todos os direitos reservados.</span>
+    <span>Desenvolvido com 🎣</span>
+  </div>
+
+</body>
+</html>

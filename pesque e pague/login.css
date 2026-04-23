@@ -1,0 +1,285 @@
+:root {
+      --verde-escuro: #1a3a2a;
+      --verde-medio: #2d6a4f;
+      --verde-claro: #52b788;
+      --dourado: #c9a84c;
+      --bege: #f5f0e8;
+      --branco: #ffffff;
+      --cinza-texto: #4a4a4a;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      background: var(--verde-escuro);
+      overflow: hidden;
+    }
+
+    /* Lado esquerdo - imagem/decoração */
+    .left-panel {
+      flex: 1;
+      background: linear-gradient(160deg, #0d2118 0%, #1a3a2a 40%, #2d6a4f 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .left-panel::before {
+      content: '';
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(82,183,136,0.15) 0%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .water-rings {
+      position: absolute;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+
+    .ring {
+      border: 1px solid rgba(82,183,136,0.25);
+      border-radius: 50%;
+      animation: ripple 3s ease-out infinite;
+    }
+    .ring:nth-child(1) { width: 60px; height: 20px; animation-delay: 0s; }
+    .ring:nth-child(2) { width: 120px; height: 40px; margin-top: -30px; animation-delay: 0.3s; }
+    .ring:nth-child(3) { width: 200px; height: 65px; margin-top: -50px; animation-delay: 0.6s; }
+    .ring:nth-child(4) { width: 300px; height: 95px; margin-top: -70px; animation-delay: 0.9s; }
+
+    @keyframes ripple {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.8; }
+    }
+
+    .brand-logo {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .fish-icon {
+      font-size: 72px;
+      display: block;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 0 20px rgba(82,183,136,0.5));
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .brand-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: var(--branco);
+      line-height: 1;
+      letter-spacing: 2px;
+    }
+
+    .brand-tagline {
+      font-size: 13px;
+      color: var(--verde-claro);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .decorative-line {
+      width: 80px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+      margin: 20px auto;
+    }
+
+    .left-quote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: rgba(255,255,255,0.5);
+      font-size: 15px;
+      text-align: center;
+      max-width: 280px;
+      line-height: 1.7;
+    }
+
+    /* Lado direito - formulário */
+    .right-panel {
+      width: 460px;
+      background: var(--bege);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 50px;
+    }
+
+    .login-box {
+      width: 100%;
+    }
+
+    .login-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      color: var(--verde-escuro);
+      margin-bottom: 6px;
+    }
+
+    .login-subtitle {
+      color: var(--cinza-texto);
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--verde-escuro);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1.5px solid #ddd;
+      background: var(--branco);
+      border-radius: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 15px;
+      color: var(--cinza-texto);
+      transition: border-color 0.3s, box-shadow 0.3s;
+      outline: none;
+    }
+
+    .form-group input:focus {
+      border-color: var(--verde-claro);
+      box-shadow: 0 0 0 3px rgba(82,183,136,0.15);
+    }
+
+    .form-extras {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+      font-size: 13px;
+    }
+
+    .form-extras label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--cinza-texto);
+      cursor: pointer;
+    }
+
+    .form-extras input[type="checkbox"] {
+      accent-color: var(--verde-medio);
+      width: 16px;
+      height: 16px;
+    }
+
+    .form-extras a {
+      color: var(--verde-medio);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, var(--verde-medio), var(--verde-escuro));
+      color: var(--branco);
+      border: none;
+      border-radius: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-login:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(45,106,79,0.4);
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 28px 0;
+      color: #bbb;
+      font-size: 12px;
+    }
+    .divider::before, .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #ddd;
+    }
+
+    .btn-guest {
+      width: 100%;
+      padding: 14px;
+      background: transparent;
+      border: 1.5px solid var(--verde-medio);
+      color: var(--verde-medio);
+      border-radius: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+    }
+
+    .btn-guest:hover {
+      background: var(--verde-medio);
+      color: var(--branco);
+    }
+
+    .register-link {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--cinza-texto);
+    }
+    .register-link a {
+      color: var(--verde-medio);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .left-panel { display: none; }
+      .right-panel { width: 100%; }
+    }
